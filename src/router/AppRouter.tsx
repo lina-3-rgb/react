@@ -12,6 +12,7 @@ import Matrisa4x4 from '@/pages/Matrisa4x4/Matrica4';
 import Hello from "@/pages/Hello/Hello";
 import Kalku from "@/pages/Kalku/Kalku";
 import Timre from "@/pages/Timer/Timer";
+import Calcu from "@/pages/Calcu/Calcu";
 
 
 
@@ -29,6 +30,7 @@ const AppRouter = () => {
             <Route path ="Hello" element={<Hello/>}/>
             <Route path ="Kalku" element={<Kalku/>}/>
             <Route path ="Timer" element={<Timre/>}/>
+            <Route path ="Calcu" element={<Calcu/>}/>
            
         </Route>
     </Routes>

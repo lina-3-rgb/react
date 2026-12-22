@@ -15,6 +15,9 @@ function Timer() {
           return 0;
         }
         return s - 1;
+
+
+        
       });
     }, 1000);
 
