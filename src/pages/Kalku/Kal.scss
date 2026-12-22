@@ -1,0 +1,49 @@
+.logic-kal {
+    width: 350px;
+    margin: 40px auto;
+    padding: 15px;
+    background: #1c1c1e;
+    border-radius: 12px;
+}
+
+.logic-kal label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.logic-kal input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 5px;
+    padding: 8px;
+    background: #2c2c2e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+.logic-kal-buttons {
+    margin-top: 12px;
+}
+
+.logic-kal-buttons button {
+    width: 52px;
+    margin: 3px;
+    padding: 12px 0;
+    border: none;
+    border-radius: 8px;
+    background: #2c2c2e;
+    color: white;
+    cursor: pointer;
+}
+
+.logic-kal-buttons button:last-child {
+    background: #1e90ff;
+}
+
+.logic-kal-result {
+    margin-top: 10px;
+    padding: 10px;
+    background: #2c2c2e;
+    border-radius: 8px;
+}
