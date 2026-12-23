@@ -23,7 +23,7 @@ export default function Calku() {
     }
 
     const divide = () => {
-      const d = Number(One) - Number(Two);
+      const d = Number(One) / Number(Two);
       setresult(String(d));
     }
     function clear() {

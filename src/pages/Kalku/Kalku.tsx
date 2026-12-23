@@ -4,7 +4,6 @@ import "./Kal.scss";
 export default function Calku() {
   const [One, setOne] = useState("");
   const [Two, setTwo] = useState("");
-  const [Znak, setZnak] = useState("");
   const [result, setresult] = useState("");
   
 
@@ -19,14 +18,29 @@ export default function Calku() {
     }
 
     const dont = () => {
-      const no = Number(One) + Number(Two);
-      setresult(String(no));
+      
+      if (One == "1"){
+        setresult("0")
+        
+    }
+     if (One == "0"){
+      setresult("1")
+     }
+     if (Two == "1"){
+        setresult("0")
+        
+    }
+     if (Two == "0"){
+      setresult("1")
+     }
+
+     
     }
     function clear() {
       setOne("");
       setTwo("");
       setresult("");
-      setZnak("");
+      
     }
 
     return (
@@ -40,7 +54,7 @@ export default function Calku() {
           <button onClick={or}>И</button>
           <button onClick={and}>ИЛИ</button>
           <button onClick={dont}>НЕ</button>
-         
+        
           <button onClick={clear}>AC</button>
         </div>
       </div>
